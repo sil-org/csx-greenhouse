@@ -4,7 +4,7 @@
 
 https://github.com/organizations/sil-org/settings/apps/new
 
-- Callback URLs: the Amplify branch URLs with a trailing `/`, plus `http://localhost:5173/`
+- Callback URL: `http://localhost:5173/` for now; add each Amplify branch URL (with a trailing `/`) after step 3
 - Expire user authorization tokens: on
 - Webhook: off
 - Repository permissions, all **read-only**: Issues, Pull requests, Dependabot alerts
@@ -19,7 +19,7 @@ is the list Greenhouse shows.
 
 ## 3. Create the Amplify app
 
-Connect this repo with branches `develop` and `main`. Amplify reads `amplify.yml`.
+Connect this repo with branch `develop`, and add `main` once you create it for production. Amplify reads `amplify.yml`.
 It needs a service role with `AmplifyBackendDeployFullAccess`.
 
 Environment variables (set `APP_ORIGIN` separately for each branch):
